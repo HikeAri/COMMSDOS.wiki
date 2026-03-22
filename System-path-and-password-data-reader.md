@@ -1,0 +1,61 @@
+Essential Module 1
+# System path and password data reader
+
+When you first set up your COMMSDOS, the file `commsdos-dirpath-install` helps you create the 3 necessary files for COMMSDOS to operate as intended. The 3 files mentioned include: `syspath` contains the COMMSDOS directory, 'raw-syspath` contains the same thing as before but this one replaces the forward slash with backslash, and `pw-store` stores your login password which you can edit anytime you want.<br>
+Below is the full code:
+
+```
+sys_lock = True
+os.system('cls')
+while sys_lock == True:
+    try:
+        with open('bootpath', 'r') as bootfilesdir:
+            bootpath = bootfilesdir.read()
+            bootfilesdir.close()
+        with open(f'{bootpath}/syspath', 'r') as pathfile:
+            syspath = pathfile.read()
+            pathfile.close()
+        with open(f'{bootpath}/raw-syspath', 'r') as rwpathfile:
+            raw_syspath = rwpathfile.read()
+            rwpathfile.close()
+        with open(f'{bootpath}/pw-store', 'r') as pwfile:
+            pw_store = pwfile.read()
+            pwfile.close()
+        sys_lock = False
+    except:
+        print("FATAL ERROR: [F402] Necessary files are absent in the drive. Please contact system administrators immediately.")
+        input("Press ENTER to initiate system restart.")
+```
+Initially, the system locks you from giving any command prompts by creating a variable `sys_lock` and setting it to the value `True`. Then, the terminal will clear all the texts from the BIOS startup sequence.<br><br>
+
+The file data reader is put in a while loop; when the condition of `sys_lock` is still set to `True`, it will continue looping until the condition is changed. When one or more of the 3 files are missing, the system will go to the `except` block and go into a lockdown mode.
+
+```
+    except:
+        print("FATAL ERROR: [F402] Necessary files are absent in the drive. Please contact system administrators immediately.")
+        input("Press ENTER to initiate system restart.")
+```
+The lockdown mode makes the system print-looping the "FATAL ERROR: [402]" text, and users are given the initiative to fix/retrieve the 3 files before restarting the system. When all the 3 files are available and in their normal state, the system will continue to boot normally after pressing 'Enter'.<br><br>
+
+```
+    try:
+        with open('bootpath', 'r') as bootfilesdir:
+            bootpath = bootfilesdir.read()
+            bootfilesdir.close()
+```
+The `bootpath` file which was configured during the dirpath-install phase, contains the directory path of the 3 files. The system will read and store the path into a variable for the other file reader code blocks to recognise the path of the 3 files.
+
+```
+        with open(f'{bootpath}/syspath', 'r') as pathfile:
+            syspath = pathfile.read()
+            pathfile.close()
+        with open(f'{bootpath}/raw-syspath', 'r') as rwpathfile:
+            raw_syspath = rwpathfile.read()
+            rwpathfile.close()
+        with open(f'{bootpath}/pw-store', 'r') as pwfile:
+            pw_store = pwfile.read()
+            pwfile.close()
+        sys_lock = False
+```
+As you can see above, the `bootpath` variable stored earlier is used in `f'{bootpath}/...'`. All the data from `syspath`, `raw-syspath`, and `pw-store` is stored in their respective variables.<br><br>
+After all the processes are done, the value of `sys_lock` will be set to `False`, allowing the OS to boot normally, and users can now input their password.
