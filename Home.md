@@ -1,7 +1,8 @@
 # 🖥️ Welcome to the COMMSDOS wiki!
 Here, you can find documents on the DOS structure and functionality, along with some background (lore) to help explain what all of this is about.
 
-### Navigations
+## Navigations
+### Code Explanations
 * <b>👥 Community-made Modules</b>
     + Getting started
     + Creating the script
@@ -37,9 +38,17 @@ Here, you can find documents on the DOS structure and functionality, along with 
     + `copyf`
     + `mkf`
 
+### Module Guides & Misc
+* <b>🔐 Encryption</b>
+    + Getting started
+    + EC chars & channels
+
+* <b>🔑 Decryption</b>
+    + Auto & manual decryption
+
 * <b>📃 Lore thingy</b>
     + Map & background story/setting
 
-<br>Update(s): Finished listing all the navigations | 22/3/26 - 9:39 AM
+<br>Update(s): Split into 2 sections | 22/3/26 - 7:05 PM
 <br>Will be updating when I have some free time twt
 <br><br>
