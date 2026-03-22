@@ -8,7 +8,7 @@ Here, you can find documents on the DOS structure and functionality, along with 
     + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Community%E2%80%90made-Commands-%E2%80%90-Getting-Started#writing-the-command-script">Creating the script</a>
 
 * <b>🛠️ Essential Modules</b>
-    + System path and password data reader
+    + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Essential-Modules">System path and password data reader</a>
     + Important variables
     + System shutdown
     + System loading spinner
