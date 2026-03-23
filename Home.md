@@ -4,8 +4,8 @@ Here, you can find documents on the DOS structure and functionality, along with 
 ## Navigations
 ### Code Explanations
 * <b>👥 Community-made Modules</b>
-    + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Community%E2%80%90made-Commands-%E2%80%90-Getting-Started">Getting started</a>
-    + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Community%E2%80%90made-Commands-%E2%80%90-Getting-Started#writing-the-command-script">Creating the script</a>
+    + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Community%E2%80%90made-Commands">Getting started</a>
+    + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Community%E2%80%90made-Commands#writing-the-command-script">Creating the script</a>
 
 * <b>🛠️ Essential Modules</b>
     + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Essential-Modules">System path and password data reader</a>
