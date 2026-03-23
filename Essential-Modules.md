@@ -1,7 +1,7 @@
 Essential Module 1
 # System path and password data reader
 
-When you first set up your COMMSDOS, the file `commsdos-dirpath-install` helps you create the 3 necessary files for COMMSDOS to operate as intended. The 3 files mentioned include: `syspath` contains the COMMSDOS directory, 'raw-syspath` contains the same thing as before but this one replaces the forward slash with backslash, and `pw-store` stores your login password which you can edit anytime you want.<br>
+When you first set up your COMMSDOS, the file `commsdos-dirpath-install` helps you create the 3 necessary files for COMMSDOS to operate as intended. The 3 files mentioned include: `syspath` contains the COMMSDOS directory, `raw-syspath` contains the same thing as before but this one replaces the forward slash with backslash, and `pw-store` stores your login password which you can edit anytime you want.<br>
 Below is the full code:
 
 ```
