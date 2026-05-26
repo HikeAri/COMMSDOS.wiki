@@ -66,7 +66,7 @@ After you've finished writing your module's script, add its call command in `cmd
 elif cmdsplit[0] in cmdaddons:
     #addpoint
 ```
-After line 1510 (one that contains the code shown above) in `sysbat.py` or line 1450 in `test.py`, you can now integrate the call command by typing this first:
+After line 1436 (one that contains the code shown above) in `sysbat.py` or line 1386 in `test.py`, you can now integrate the call command by typing this first:
 ```
 if cmdsplit[0] == <call-command>:
 ```
