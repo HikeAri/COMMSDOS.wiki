@@ -59,3 +59,7 @@ The `bootpath` file which was configured during the dirpath-install phase, conta
 ```
 As you can see above, the `bootpath` variable stored earlier is used in `f'{bootpath}/...'`. All the data from `syspath`, `raw-syspath`, and `pw-store` is stored in their respective variables.<br><br>
 After all the processes are done, the value of `sys_lock` will be set to `False`, allowing the OS to boot normally, and users can now input their password.
+
+<br><br><br>
+Essential Module 2
+# Important variables
