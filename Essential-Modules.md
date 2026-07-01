@@ -81,3 +81,29 @@ for the `renf` system command:
 if oldfname in sysdata:
     print(">Cannot rename system files.")
 ```
+
+<br><br><br>
+Essential Module 3
+# System shutdown
+
+Before shutting down the system, COMMSDOS needs to make sure that all modules are stopped so that the system loop will break. Below is the module that does exactly what was mentioned earlier:
+```
+def sys_shutdown():
+    global sys_pass
+    global sys_on
+    global breakall
+    sys_pass = False
+    sys_on = False
+    breakall = True
+```
+
+As for the command to shut down the system, you can do it either in the login sequence where you input your password or in the main command prompt. To initiate system shutdown, users must input `term:uintfc.tmx --std`.
+```
+elif cmdsplit[0] == "term:uintfc.tmx" and cmdsplit[1] == "--std":
+    sys_load(4, "Terminating all processes... ")
+    print(">Shutting down COMMSDOS...")
+    time.sleep(2)
+    clear_terminal()
+    sys_shutdown()
+    break
+```
