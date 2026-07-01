@@ -60,6 +60,7 @@ The `bootpath` file which was configured during the dirpath-install phase, conta
 As you can see above, the `bootpath` variable stored earlier is used in `f'{bootpath}/...'`. All the data from `syspath`, `raw-syspath`, and `pw-store` is stored in their respective variables.<br><br>
 After all the processes are done, the value of `sys_lock` will be set to `False`, allowing the OS to boot normally, and users can now input their password.
 
+
 <br><br><br>
 Essential Module 2
 # Variables that store unmodifiable files/dirs
@@ -107,3 +108,11 @@ elif cmdsplit[0] == "term:uintfc.tmx" and cmdsplit[1] == "--std":
     sys_shutdown()
     break
 ```
+The `sys_load` line prints out a fake spinner for 4 seconds, then the system prints out a message followed by the initiation of the `sys_shutdown()` module.
+
+
+<br><br><br>
+Essential Module 4
+# Windows CMD terminal input & output
+
+Aa
