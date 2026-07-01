@@ -26,7 +26,7 @@ while sys_lock == True:
         print("FATAL ERROR: [F402] Necessary files are absent in the drive. Please contact system administrators immediately.")
         input("Press ENTER to initiate system restart.")
 ```
-Initially, the system locks you from giving any command prompts by creating a variable `sys_lock` and setting it to the value `True`. Then, the terminal will clear all the texts from the BIOS startup sequence.<br><br>
+Initially, the system locks you from giving any command prompts by creating a variable `sys_lock` and setting it to the value `True`. Then, the terminal will clear all the text from the BIOS startup sequence.<br><br>
 
 The file data reader is put in a while loop; when the condition of `sys_lock` is still set to `True`, it will continue looping until the condition is changed. When one or more of the 3 files are missing, the system will go to the `except` block and go into a lockdown mode.
 
@@ -62,4 +62,22 @@ After all the processes are done, the value of `sys_lock` will be set to `False`
 
 <br><br><br>
 Essential Module 2
-# Important variables
+# Variables that store unmodifiable files/dirs
+
+These variables serve to protect important system files and directories that cannot be edited or deleted. They can be found in the code (code line refers to the `sysbat.py` file):
+
+` sysdir = ["floppy_disks", "dos_storage_dir", "ct_signalcatch", "act_ipfetch", "catalyst_pcie", "encmsg_temp"] ` - line 42 <br>
+` sysdata = ["dosinfo_model", "dosinfo_user", "ota_size.txt", "ota_sv.txt", "sysver", "sysbat.py", "test.py", "userdir_par", "enctempfile"] ` - line 43 <br>
+
+You can find these being used inside the system command modules for `rmdir`, `rmf` and `renf`. Below are the sample lines from the modules:<br><br>
+for the `rmdir` system command:
+```
+if dirname in sysdir:
+    print(">Cannot delete system directories.")
+```
+
+for the `renf` system command:
+```
+if oldfname in sysdata:
+    print(">Cannot rename system files.")
+```
