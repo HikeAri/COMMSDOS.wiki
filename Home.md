@@ -10,8 +10,7 @@ Here, you can find documents on the DOS structure and functionality, along with 
 * <b>🛠️ Essential Modules</b>
     + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Essential-Modules">System path and password data reader</a>
     + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Essential-Modules#variables-that-store-unmodifiable-filesdirs">Variables that store unmodifiable files/dirs</a>
-    + System shutdown
-    + System loading spinner
+    + <a href="https://github.com/HikeAri/COMMSDOS/wiki/Essential-Modules#system-shutdown">System shutdown</a>
     + Windows CMD terminal input & output
     + System help command
 
